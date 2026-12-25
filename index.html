@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Fatih Kurt — AI &amp; Automation Engineer</title>
-<meta name="description" content="Fatih Kurt builds production RAG systems, LLM agent workflows, and industrial data pipelines. AI &amp; Automation Engineer at Siemens, ex-BMW." />
+<title>Fatih Kurt | AI &amp; Automation Consultant</title>
+<meta name="description" content="Fatih Kurt designs and builds AI agents, RAG systems and process automation. AI &amp; Automation Consultant at rms GmbH in Frankfurt, previously Siemens and BMW." />
 <style>
   /* ---------------------------------------------------
      TOKENS
@@ -280,39 +280,6 @@
   footer.site{ padding: 32px 0; }
   .foot-row{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap: 12px; font-size: 12.5px; color: var(--text-faint); font-family: var(--mono); }
 
-  /* --------------- AI TWIN WIDGET --------------- */
-  .twin-launcher{
-    position: fixed; right: 24px; bottom: 24px; z-index: 60;
-    display:flex; align-items:center; gap:10px; padding: 12px 16px 12px 12px;
-    background: var(--surface); border: 1px solid var(--border); border-radius: 999px;
-    box-shadow: var(--shadow); cursor:pointer; font-size: 13.5px; color: var(--text);
-  }
-  .twin-launcher .avatar{
-    width: 26px; height: 26px; border-radius: 50%; background: var(--accent-soft); color: var(--accent);
-    display:flex; align-items:center; justify-content:center; font-size: 13px;
-  }
-  .twin-panel{
-    position: fixed; right: 24px; bottom: 90px; z-index: 60; width: 320px; max-width: calc(100vw - 48px);
-    background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow);
-    display:none; flex-direction: column; overflow:hidden;
-  }
-  .twin-panel.open{ display:flex; }
-  .twin-head{ padding: 14px 16px; border-bottom: 1px solid var(--border); display:flex; justify-content:space-between; align-items:center; }
-  .twin-head .title{ font-size: 13.5px; font-weight: 600; }
-  .twin-head .sub{ font-family: var(--mono); font-size: 11px; color: var(--text-faint); }
-  .twin-toggle{ display:flex; border: 1px solid var(--border); border-radius: 7px; overflow:hidden; font-family: var(--mono); font-size: 10.5px; }
-  .twin-toggle button{ border:none; background: var(--surface); color: var(--text-faint); padding: 5px 8px; cursor:pointer; }
-  .twin-toggle button.active{ background: var(--accent-soft); color: var(--accent); }
-  .twin-body{ padding: 14px 16px; display:flex; flex-direction:column; gap: 10px; min-height: 160px; }
-  .bubble{ font-size: 13px; padding: 9px 12px; border-radius: 10px; max-width: 85%; line-height:1.4; }
-  .bubble.bot{ background: var(--surface-2); align-self:flex-start; border: 1px solid var(--border-soft); }
-  .bubble.user{ background: var(--accent-soft); color: var(--accent); align-self:flex-end; }
-  .twin-soon{ text-align:center; padding: 18px 10px; color: var(--text-faint); font-size: 12.5px; }
-  .twin-soon .ribbon{ font-family: var(--mono); font-size: 10.5px; color: var(--accent-2); background: var(--accent-2-soft); padding: 3px 8px; border-radius: 999px; display:inline-block; margin-bottom: 10px; }
-  .twin-input{ display:flex; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--border); }
-  .twin-input input{ flex:1; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; color: var(--text-faint); font-size: 13px; }
-  .twin-input button{ background: var(--surface-2); border: 1px solid var(--border); color: var(--text-faint); border-radius: 8px; padding: 8px 12px; font-family: var(--mono); font-size: 11px; cursor: not-allowed; }
-
   /* scroll reveal */
   .reveal{ opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
   .reveal.in{ opacity: 1; transform: none; }
@@ -345,8 +312,8 @@
   <section class="hero" style="border-bottom:1px solid var(--border); padding-top:72px;">
     <div class="wrap hero-grid">
       <div class="hero-inner">
-        <h1>Building production-grade <span class="accent-word">AI systems</span> &amp; industrial data pipelines.</h1>
-        <p class="lede">AI &amp; Automation Engineer shipping RAG pipelines, LLM agent workflows, and process automation at Siemens — on a data engineering foundation built at BMW.</p>
+        <h1>I build <span class="accent-word">AI systems</span> that take repetitive work off people's hands.</h1>
+        <p class="lede">AI &amp; Automation Consultant at rms GmbH in Frankfurt. I start with the problem, design the solution and build it myself. Before that, I built LLM applications at Siemens and data pipelines at BMW.</p>
         <div class="hero-ctas">
           <a href="#projects" class="btn btn-primary">View Projects</a>
           <a href="assets/cv_en.pdf" download class="btn btn-ghost">Download CV ↓</a>
@@ -366,7 +333,7 @@
       <div class="section-head reveal">
         <div>
           <div class="tag-eyebrow">selected work</div>
-          <h2>Projects worth a second look</h2>
+          <h2>Projects</h2>
         </div>
         <div class="section-id">SECTION::PROJECTS</div>
       </div>
@@ -375,13 +342,14 @@
         <div class="proj-card featured">
           <div class="copy">
             <div class="top">
-              <h3>Local-First RAG Pipeline</h3>
-              <span class="proj-badge badge-flagship">Flagship</span>
+              <h3>RAG System for Technical Standards</h3>
+              <span class="proj-badge badge-flagship">Open source</span>
             </div>
-            <p>100% on-prem retrieval-augmented generation stack — no data leaves the machine. Chunking and retrieval tuned against real queries, served through a self-hosted vLLM endpoint, evaluated with RAGAS before rollout.</p>
-            <p>The diagram shows the two halves of the system: the offline ingestion path that turns a raw document corpus into embeddings, and the online query path that retrieves the relevant chunks and grounds the LLM's answer in them.</p>
+            <p>Answers questions about internet standards (IETF RFCs) and cites the exact section for every claim. If the retrieved text does not contain the answer, it is told to say so instead of guessing.</p>
+            <p>Documents are split by section and embedded locally. A cross-encoder reranks the search results, and Claude answers only from the best passages. The repository includes a 15-question evaluation set, 23 tests and CI.</p>
             <div class="tags">
-              <span class="tag">ChromaDB</span><span class="tag">vLLM</span><span class="tag">RAGAS</span><span class="tag">Docker</span><span class="tag">FastAPI</span>
+              <span class="tag">Python</span><span class="tag">ChromaDB</span><span class="tag">Reranking</span><span class="tag">Claude</span><span class="tag">FastAPI</span>
+              <a class="tag" href="https://github.com/Fatthkurt/rag-rfc-standards" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </div>
 
@@ -390,7 +358,7 @@
               <div class="dots"><span></span><span></span><span></span></div>
               <div class="label">rag_pipeline.trace</div>
             </div>
-            <svg class="pipeline-svg" viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RAG pipeline: documents are chunked and embedded into a vector database; an engineer's query is retrieved against it and answered by the LLM.">
+            <svg class="pipeline-svg" viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RAG pipeline: documents are chunked and embedded into a vector database; a question is matched against it, the results are reranked, and the LLM answers with citations.">
               <path class="p-edge" d="M60,40 L60,110" />
               <path class="p-flow" d="M60,40 L60,110" />
               <path class="p-edge" d="M60,110 L60,180" />
@@ -409,12 +377,12 @@
               <g>
                 <circle class="p-node-circle" cx="60" cy="24" r="20"/>
                 <text class="p-node-title" x="60" y="27" text-anchor="middle">DOC</text>
-                <text class="p-node-text" x="60" y="58" text-anchor="middle">standards corpus</text>
+                <text class="p-node-text" x="60" y="58" text-anchor="middle">RFC documents</text>
               </g>
               <g>
                 <circle class="p-node-circle" cx="60" cy="110" r="20"/>
                 <text class="p-node-title" x="60" y="113" text-anchor="middle">CHUNK</text>
-                <text class="p-node-text" x="60" y="144" text-anchor="middle">tuned splits</text>
+                <text class="p-node-text" x="60" y="144" text-anchor="middle">by section</text>
               </g>
               <g>
                 <circle class="p-node-circle" cx="60" cy="196" r="20"/>
@@ -424,7 +392,7 @@
               <g>
                 <circle class="p-node-circle" cx="300" cy="24" r="20"/>
                 <text class="p-node-title" x="300" y="27" text-anchor="middle">QUERY</text>
-                <text class="p-node-text" x="300" y="58" text-anchor="middle">engineer asks</text>
+                <text class="p-node-text" x="300" y="58" text-anchor="middle">user asks</text>
               </g>
               <g>
                 <circle class="p-node-circle" cx="300" cy="110" r="20"/>
@@ -433,7 +401,7 @@
               </g>
               <g>
                 <circle class="p-node-circle" cx="300" cy="196" r="20"/>
-                <text class="p-node-title" x="300" y="199" text-anchor="middle">RETR.</text>
+                <text class="p-node-title" x="300" y="199" text-anchor="middle">RERANK</text>
               </g>
 
               <g class="p-node-active">
@@ -442,20 +410,20 @@
                 <text class="p-node-text" x="180" y="270" text-anchor="middle">answer</text>
               </g>
             </svg>
-            <div class="caption">ingest ↓ · retrieve ↓ · generate — fully on-prem</div>
+            <div class="caption">ingest ↓ · retrieve and rerank ↓ · answer with citations</div>
           </div>
         </div>
 
         <div class="proj-card featured">
           <div class="copy">
             <div class="top">
-              <h3>Dual-Agent Coding Harness</h3>
-              <span class="proj-badge badge-research">Agent eval · OSS</span>
+              <h3>Dual-Agent Harness</h3>
+              <span class="proj-badge badge-research">Open source</span>
             </div>
-            <p>A <b>coder</b> agent implements a REST API spec inside a network-isolated Docker sandbox. A separate <b>black-box tester</b> agent — no file, shell, or git access — probes the running service over HTTP and checks its behaviour against the spec. Neither agent ever sees the golden test suite.</p>
-            <p>The harness is the real product: it validates every ledger append, gates file writes behind task claims, measures scope creep, merges bug reports back into the task list, and records every token, tool call, and transcript. The coder/tester round loop is a checkpointed LangGraph that resumes mid-run after a crash.</p>
+            <p>An experiment in agent reliability. A <b>coder</b> agent writes a REST API inside a Docker sandbox with no network access. A <b>tester</b> agent checks the running service over HTTP against the same spec, without ever seeing the code.</p>
+            <p>The harness around them measures everything: token use, change scope and the results of a hidden test suite. The coder and tester rounds run as a LangGraph with checkpoints, so an interrupted run can resume.</p>
             <div class="tags">
-              <span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Docker</span><span class="tag">Claude</span><span class="tag">Golden tests</span>
+              <span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">Docker</span><span class="tag">OpenRouter</span><span class="tag">Langfuse</span>
               <a class="tag" href="https://github.com/Fatthkurt/dual-agent-harness" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </div>
@@ -514,38 +482,16 @@
                 <text class="p-node-title" x="180" y="274" text-anchor="middle">GOLD</text>
               </g>
             </svg>
-            <div class="caption">coder ⇄ tester · every token &amp; diff measured against hidden tests</div>
-          </div>
-        </div>
-
-        <div class="proj-card">
-          <div class="top">
-            <h3>B2B AI Concierge — Boutique Hotels</h3>
-            <span class="proj-badge badge-flagship">In market</span>
-          </div>
-          <p>Multilingual LLM concierge for hotels with multi-tier model routing to cut inference cost. MVP deployed; now onboarding first pilot clients.</p>
-          <div class="tags">
-            <span class="tag">n8n</span><span class="tag">OpenRouter</span><span class="tag">Telegram Bot API</span><span class="tag">Python</span>
-          </div>
-        </div>
-
-        <div class="proj-card">
-          <div class="top">
-            <h3>Autonomous Driving — TTC Perception</h3>
-            <span class="proj-badge badge-research">Sensor data</span>
-          </div>
-          <p>Real-time time-to-collision ROS 2 nodes fused with perception, tested in simulation and on the physical vehicle, plus a Pure-Pursuit controller and the team's reproducible Docker setup.</p>
-          <div class="tags">
-            <span class="tag">ROS 2</span><span class="tag">Docker</span><span class="tag">Gazebo</span><span class="tag">C++</span>
+            <div class="caption">coder ⇄ tester · measured against hidden tests</div>
           </div>
         </div>
 
         <div class="proj-card wide">
           <div class="top">
-            <h3>RL for Adaptive Traffic Signal Control</h3>
+            <h3>Human vs. AI: Reinforcement Learning for Traffic Signals</h3>
             <span class="proj-badge badge-research">Thesis · 1.3</span>
           </div>
-          <p>PPO agents and human players control signals side by side in SUMO with a live Pygame view; training runs and hyperparameter sweeps tracked in MLflow against human baselines.</p>
+          <p>My bachelor thesis: a framework where human players compete with reinforcement learning agents (PPO) at controlling traffic signals. Training runs and hyperparameter sweeps are tracked in MLflow.</p>
           <div class="tags">
             <span class="tag">Python</span><span class="tag">SUMO/TraCI</span><span class="tag">PPO</span><span class="tag">MLflow</span>
           </div>
@@ -554,9 +500,9 @@
         <div class="proj-card">
           <div class="top">
             <h3>Meeting Summarizer</h3>
-            <span class="proj-badge badge-flagship">In production</span>
+            <span class="proj-badge badge-flagship">Siemens</span>
           </div>
-          <p>Turns 60+ minute meeting recordings into structured output: what was discussed, which decisions and action items came out of it, and who owns each task — fed straight back into the team's workflow instead of sitting in a transcript.</p>
+          <p>Turns transcripts of meetings longer than an hour into structured output: what was discussed, what was decided, and who owns each action item.</p>
           <div class="tags">
             <span class="tag">Python</span><span class="tag">LLM Prompting</span><span class="tag">Transcript Chunking</span>
           </div>
@@ -565,11 +511,22 @@
         <div class="proj-card">
           <div class="top">
             <h3>Email Urgency Classifier</h3>
-            <span class="proj-badge badge-flagship">In production</span>
+            <span class="proj-badge badge-flagship">Siemens</span>
           </div>
-          <p>An n8n workflow that pipes incoming mail through an LLM classifier and tags each message with a traffic-light rating — 🔴 urgent, 🟡 needs a reply, 🟢 no action needed — so engineers triage inboxes at a glance instead of reading everything.</p>
+          <p>An n8n workflow that sends incoming mail through an LLM and tags each message: 🔴 urgent, 🟡 needs a reply, 🟢 no action needed. I proposed it, calculated the time saved and presented the business case.</p>
           <div class="tags">
-            <span class="tag">n8n</span><span class="tag">LLM Prompting</span><span class="tag">HTML-to-Text</span><span class="tag">Power Automate</span>
+            <span class="tag">n8n</span><span class="tag">LLM Prompting</span><span class="tag">HTML-to-Text</span>
+          </div>
+        </div>
+
+        <div class="proj-card wide">
+          <div class="top">
+            <h3>Autonomous Driving: Time-to-Collision</h3>
+            <span class="proj-badge badge-research">Team project</span>
+          </div>
+          <p>Real-time ROS 2 nodes that estimate the time to collision, tested in simulation and on the actual vehicle. I also built the team's Docker setup.</p>
+          <div class="tags">
+            <span class="tag">ROS 2</span><span class="tag">Docker</span><span class="tag">Gazebo</span><span class="tag">C++</span>
           </div>
         </div>
       </div>
@@ -582,7 +539,7 @@
       <div class="section-head reveal">
         <div>
           <div class="tag-eyebrow">experience</div>
-          <h2>Engineering impact, in order</h2>
+          <h2>Where I have worked</h2>
         </div>
         <div class="section-id">SECTION::EXPERIENCE</div>
       </div>
@@ -590,49 +547,36 @@
       <div class="timeline reveal">
         <div class="tl-item">
           <div class="tl-head">
-            <span class="tl-role">AI &amp; Automation Engineer — <span class="tl-org">Siemens</span></span>
-            <span class="tl-date">02/2026 – present</span>
+            <span class="tl-role">AI &amp; Automation Consultant, <span class="tl-org">rms GmbH</span></span>
+            <span class="tl-date">11/2026 – present</span>
           </div>
-          <div class="tl-context">AI tooling for an engineering department · Nuremberg</div>
+          <div class="tl-context">Full-time · Frankfurt am Main</div>
           <ul>
-            <li>Built and deployed a <b>RAG system</b> over a 500-document technical standards corpus — ingestion, chunking, Chroma retrieval, and generation through the internal Siemens LLM API. Now used by <b>40 engineers</b> in place of manual PDF search.</li>
-            <li>Shipped an <b>LLM email classification pipeline</b> via Power Automate; proposed the project, quantified the time saved, and got it approved by IT.</li>
-            <li>Wrote a <b>meeting summarizer</b> handling 60+ minute transcripts with chunking, returning structured action items into the team workflow.</li>
-            <li>Automated recurring department processes, including a daily Planner-to-Excel backup.</li>
+            <li>Designing and building <b>AI agents and automations</b>, from the first idea to a working solution.</li>
           </ul>
         </div>
         <div class="tl-item">
           <div class="tl-head">
-            <span class="tl-role">Software Engineer, Data &amp; Analytics — <span class="tl-org">BMW</span></span>
-            <span class="tl-date">08/2024 – 02/2026</span>
+            <span class="tl-role">AI &amp; Automation Engineer, <span class="tl-org">Siemens</span></span>
+            <span class="tl-date">03/2026 – 10/2026</span>
           </div>
-          <div class="tl-context">Intern → working student, BMW &amp; MINI digital customer channels · Munich</div>
+          <div class="tl-context">AI tooling for an engineering department · part-time · Erlangen</div>
           <ul>
-            <li>Built and maintained <b>KPI dashboards</b> (Tableau, Power BI, Streamlit) used by ~150 people across several product teams.</li>
-            <li>Automated data pipelines on <b>AWS &amp; Snowflake</b>, pulling from 30+ source systems into roughly 200 tables.</li>
-            <li>Wrote a monitoring script with email alerting so test failures surface immediately.</li>
+            <li>Built and deployed a <b>RAG system</b> over technical standards, from ingestion to evaluated answers.</li>
+            <li>Built an <b>AI agent in Microsoft Teams</b> that answers questions about lab services.</li>
+            <li>Automated <b>email classification</b> and meeting follow-ups with LLMs, Python and n8n.</li>
           </ul>
         </div>
         <div class="tl-item">
           <div class="tl-head">
-            <span class="tl-role">Embedded Software Engineer — <span class="tl-org">Continental</span></span>
-            <span class="tl-date">02/2024 – 08/2024</span>
+            <span class="tl-role">Data Engineer, <span class="tl-org">BMW Group</span></span>
+            <span class="tl-date">08/2024 – 01/2026</span>
           </div>
-          <div class="tl-context">Head-Up Displays, working student · Ingolstadt</div>
+          <div class="tl-context">Started as an intern, then part-time · Munich</div>
           <ul>
-            <li>Wrote and optimized <b>C/C++</b> modules for the MX8 board in HUD systems.</li>
-            <li>Built custom <b>Yocto</b> Linux distributions and set up SSH remote access for the team's dev boards.</li>
-          </ul>
-        </div>
-        <div class="tl-item">
-          <div class="tl-head">
-            <span class="tl-role">Python Test Automation Engineer — <span class="tl-org">Magna</span></span>
-            <span class="tl-date">06/2023 – 02/2024</span>
-          </div>
-          <div class="tl-context">System validation, driving functions &amp; e-mobility · Ingolstadt</div>
-          <ul>
-            <li>Wrote executable <b>Python</b> test cases from test designs, maintained specs in DOORS for safety-relevant vehicle functions.</li>
-            <li>Tested Audi brake and steering components with EXAM and ControlDesk.</li>
+            <li>Automated data pipelines on <b>AWS and Snowflake</b> from 30+ source systems.</li>
+            <li>Analysed data with <b>SQL and Python</b> to support product decisions.</li>
+            <li>Wrote a monitoring system that sends email alerts when tests fail.</li>
           </ul>
         </div>
       </div>
@@ -645,35 +589,35 @@
       <div class="section-head reveal">
         <div>
           <div class="tag-eyebrow">capabilities</div>
-          <h2>Tech stack</h2>
+          <h2>Skills and tools</h2>
         </div>
         <div class="section-id">SECTION::STACK</div>
       </div>
 
       <div class="stack-grid reveal">
         <div class="stack-cat">
-          <div class="cat-title">Languages</div>
-          <div class="chips"><span class="chip">Python</span><span class="chip">C/C++</span><span class="chip">SQL</span></div>
+          <div class="cat-title">AI &amp; Agents</div>
+          <div class="chips"><span class="chip">RAG</span><span class="chip">LangGraph</span><span class="chip">LangChain</span><span class="chip">MCP</span><span class="chip">Multi-agent systems</span><span class="chip">LLM evaluation</span><span class="chip">Prompt engineering</span><span class="chip">Langfuse</span></div>
         </div>
         <div class="stack-cat">
-          <div class="cat-title">AI &amp; Data</div>
-          <div class="chips"><span class="chip">RAG Architecture</span><span class="chip">Vector DBs</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">CrewAI</span><span class="chip">Embeddings</span><span class="chip">Prompt Eval</span></div>
+          <div class="cat-title">Backend &amp; Data</div>
+          <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">SQL</span><span class="chip">ChromaDB</span><span class="chip">Snowflake</span></div>
         </div>
         <div class="stack-cat">
-          <div class="cat-title">MLOps &amp; Cloud</div>
-          <div class="chips"><span class="chip">Docker</span><span class="chip">FastAPI</span><span class="chip">MLflow</span><span class="chip">AWS</span><span class="chip">Snowflake</span><span class="chip">Git</span></div>
+          <div class="cat-title">Cloud &amp; MLOps</div>
+          <div class="chips"><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip">MLflow</span><span class="chip">Git</span></div>
         </div>
         <div class="stack-cat">
           <div class="cat-title">Automation</div>
-          <div class="chips"><span class="chip">n8n</span><span class="chip">Power Automate</span><span class="chip">Telegram Bot API</span></div>
+          <div class="chips"><span class="chip">n8n</span><span class="chip">Copilot Studio</span><span class="chip">Power Automate</span><span class="chip">Microsoft Teams bots</span></div>
         </div>
         <div class="stack-cat">
-          <div class="cat-title">Systems &amp; Robotics</div>
-          <div class="chips"><span class="chip">Linux</span><span class="chip">Yocto</span><span class="chip">ROS 2</span><span class="chip">Gazebo</span><span class="chip">SUMO</span></div>
+          <div class="cat-title">Consulting</div>
+          <div class="chips"><span class="chip">Process analysis</span><span class="chip">Solution design</span><span class="chip">Business cases</span><span class="chip">AI governance</span></div>
         </div>
         <div class="stack-cat">
-          <div class="cat-title">ML / Computer Vision</div>
-          <div class="chips"><span class="chip">PPO / RL</span><span class="chip">YOLO</span><span class="chip">OpenCV</span><span class="chip">TensorFlow</span></div>
+          <div class="cat-title">Machine Learning</div>
+          <div class="chips"><span class="chip">Reinforcement learning</span><span class="chip">TensorFlow</span><span class="chip">OpenCV</span><span class="chip">ROS 2</span></div>
         </div>
       </div>
     </div>
@@ -685,7 +629,7 @@
       <div class="section-head reveal">
         <div>
           <div class="tag-eyebrow">get in touch</div>
-          <h2>Let's talk about the role</h2>
+          <h2>Let's talk</h2>
         </div>
         <div class="section-id">SECTION::CONTACT</div>
       </div>
@@ -693,15 +637,14 @@
       <div class="contact-grid reveal">
         <div class="contact-links">
           <a class="contact-link" href="https://github.com/Fatthkurt" target="_blank" rel="noopener">GitHub <span class="arrow">→</span></a>
-          <a class="contact-link" href="https://linkedin.com/in/fatih-kurt" target="_blank" rel="noopener">LinkedIn <span class="arrow">→</span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/fatih-kurt-b12bb91bb" target="_blank" rel="noopener">LinkedIn <span class="arrow">→</span></a>
           <a class="contact-link" href="mailto:fatthkurt@outlook.com">fatthkurt@outlook.com <span class="arrow">→</span></a>
-          <a class="contact-link" href="tel:+491745691337">+49 174 569 1337 <span class="arrow">→</span></a>
         </div>
 
         <form class="contact-form" action="mailto:fatthkurt@outlook.com" method="post" enctype="text/plain">
           <div class="field">
             <label for="f-name">Name</label>
-            <input id="f-name" name="name" type="text" placeholder="Jane Recruiter" required />
+            <input id="f-name" name="name" type="text" placeholder="Jane Doe" required />
           </div>
           <div class="field">
             <label for="f-email">Email</label>
@@ -709,7 +652,7 @@
           </div>
           <div class="field">
             <label for="f-msg">Message</label>
-            <textarea id="f-msg" name="message" placeholder="We're hiring for an AI Engineer role and think you'd be a great fit..."></textarea>
+            <textarea id="f-msg" name="message" placeholder="What would you like to automate or build?"></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send message</button>
         </form>
@@ -719,38 +662,11 @@
 
   <footer class="site">
     <div class="wrap foot-row">
-      <span>© 2026 Fatih Kurt — Ingolstadt, DE</span>
+      <span>© 2026 Fatih Kurt — Frankfurt, DE</span>
       <span>Built with HTML / CSS / JS — no framework</span>
     </div>
   </footer>
 </main>
-
-<!-- AI TWIN WIDGET -->
-<button class="twin-launcher" id="twin-launcher">
-  <span class="avatar">◆</span> Chat with my AI Twin
-</button>
-<div class="twin-panel" id="twin-panel">
-  <div class="twin-head">
-    <div>
-      <div class="title">AI Twin</div>
-      <div class="sub">RAG-powered CV assistant</div>
-    </div>
-    <div class="twin-toggle">
-      <button id="tab-demo" class="active" type="button">PREVIEW</button>
-      <button id="tab-soon" type="button">COMING SOON</button>
-    </div>
-  </div>
-  <div class="twin-body" id="twin-body">
-    <div class="bubble user">What did you build at Siemens?</div>
-    <div class="bubble bot">A RAG system over 500 technical standards docs — Chroma retrieval + the internal LLM API. 40 engineers use it daily instead of manual PDF search.</div>
-    <div class="bubble user">Any on-prem / privacy-first work?</div>
-    <div class="bubble bot">Yes — a fully local RAG stack on vLLM, no data leaves the machine, evaluated with RAGAS before rollout.</div>
-  </div>
-  <div class="twin-input">
-    <input type="text" placeholder="Ask about my experience…" disabled />
-    <button type="button" disabled>SEND</button>
-  </div>
-</div>
 
 <script>
   // in-page nav: scroll directly instead of relying on native hash navigation
@@ -781,20 +697,6 @@
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  // AI twin widget
-  const launcher = document.getElementById('twin-launcher');
-  const panel = document.getElementById('twin-panel');
-  launcher.addEventListener('click', () => panel.classList.toggle('open'));
-
-  const tabDemo = document.getElementById('tab-demo');
-  const tabSoon = document.getElementById('tab-soon');
-  const body = document.getElementById('twin-body');
-  const demoHTML = body.innerHTML;
-  const soonHTML = '<div class="twin-soon"><span class="ribbon">COMING SOON</span><br/>The live RAG-powered version is in progress — right now this shows sample answers pulled from my CV.</div>';
-
-  tabDemo.addEventListener('click', () => { tabDemo.classList.add('active'); tabSoon.classList.remove('active'); body.innerHTML = demoHTML; });
-  tabSoon.addEventListener('click', () => { tabSoon.classList.add('active'); tabDemo.classList.remove('active'); body.innerHTML = soonHTML; });
 </script>
 
 </body>
